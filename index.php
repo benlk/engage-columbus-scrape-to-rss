@@ -33,7 +33,9 @@ $converter = new League\CommonMark\GithubFlavoredMarkdownConverter();
 		<?php echo $converter->convert( $markdown ); ?>
 	</main>
 	<footer class="site-footer">
-		<div>Engage Columbus Scrape-to-RSS</div>
+		<p>Engage Columbus Scrape-to-RSS</p>
+		<p><a href="https://benlk.github.io/">More projects like this, from Ben Keith</a></p>
+
 	</footer>
 </body>
 </html>
