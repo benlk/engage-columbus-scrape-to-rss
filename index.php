@@ -26,7 +26,8 @@ $converter = new League\CommonMark\GithubFlavoredMarkdownConverter();
 	<header class="site-header">
 		<div class="site-header__inner">
 			<a class="site-name" href="./">Engage Columb<span style="color: var(--red);">us</span> RSS</a>
-			<a class="feed-link" href="feed.xml">Subscribe to RSS <span aria-hidden="true">&#8599;</span></a>
+			<a class="feed-link" href="https://github.com/benlk/engage-columbus-scrape-to-rss">GitHub</a>
+			<a class="feed-link" href="feed.xml">Subscribe to RSS <span aria-hidden="true"><img class="inline" src="./Feed-icon.svg" alt="RSS Feed Icon"/></span></a>
 		</div>
 	</header>
 	<main class="content">

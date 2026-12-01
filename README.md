@@ -20,7 +20,7 @@ This project runs a daily scraper which:
 The RSS feed is available at:
 
 - https://raw.githubusercontent.com/benlk/engage-columbus-scrape-to-rss/refs/heads/trunk/feed.xml
-- https://benlk.github.io/engage-columbus-scrape-to-rss/feed.xml
+- https://benlk.github.io/engage-columbus-scrape-to-rss/feed.xml &mdash; this one is served with `content-type:application/xml` if that matters to your feedreader.
 
 RSS item fields:
 
